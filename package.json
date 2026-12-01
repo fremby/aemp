@@ -1,7 +1,7 @@
 {
   "name": "aemp",
   "version": "0.1.0",
-  "description": "Read ISO 15143-3 (AEMP 2.0) telematics feeds and the Fremby API into one typed stream of readings",
+  "description": "Reader for ISO/TS 15143-3 (AEMP 2.0) telematics feeds: decode, page, normalize readings",
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
