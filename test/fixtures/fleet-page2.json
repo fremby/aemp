@@ -1,0 +1,12 @@
+{
+  "Links": [
+    { "rel": "self", "href": "https://example.test/aemp/v2/15143/-3/Fleet/2" },
+    { "rel": "prev", "href": "https://example.test/aemp/v2/15143/-3/Fleet/1" }
+  ],
+  "Equipment": [
+    {
+      "EquipmentHeader": { "OEMName": "Example Machines", "Model": "EX300", "SerialNumber": "EXM300A0000003" },
+      "CumulativeOperatingHours": { "Hour": 10.0, "datetime": "2026-12-01T05:00:00Z" }
+    }
+  ]
+}

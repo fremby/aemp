@@ -1,0 +1,56 @@
+{
+  "name": "aemp",
+  "version": "0.1.0",
+  "description": "Read ISO 15143-3 (AEMP 2.0) telematics feeds and the Fremby API into one typed stream of readings",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fremby/aemp.git"
+  },
+  "homepage": "https://github.com/fremby/aemp#readme",
+  "bugs": "https://github.com/fremby/aemp/issues",
+  "keywords": [
+    "aemp",
+    "iso-15143-3",
+    "iso15143",
+    "telematics",
+    "construction-equipment",
+    "fleet",
+    "fremby"
+  ],
+  "type": "module",
+  "packageManager": "pnpm@10.34.7",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "aemp": "./bin/aemp.js"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "prepublishOnly": "pnpm build && pnpm test"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^5.9.0",
+    "vitest": "^5.1.2"
+  }
+}

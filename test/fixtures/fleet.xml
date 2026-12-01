@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Fleet xmlns="http://standards.iso.org/iso/15143/-3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" snapshotTime="2026-12-01T06:00:00Z">
+  <Links>
+    <rel>self</rel>
+    <href>https://example.test/aemp/v2/15143/-3/Fleet/1</href>
+  </Links>
+  <Equipment>
+    <EquipmentHeader>
+      <OEMName>Example Machines</OEMName>
+      <Model>EX200</Model>
+      <SerialNumber>EXM200A0000001</SerialNumber>
+      <PIN>EXM200A0000001</PIN>
+    </EquipmentHeader>
+    <Location datetime="2026-12-01T05:58:12Z">
+      <Latitude>59.9139</Latitude>
+      <Longitude>10.7522</Longitude>
+    </Location>
+    <CumulativeOperatingHours datetime="2026-12-01T05:58:12Z">
+      <Hour>4321.5</Hour>
+    </CumulativeOperatingHours>
+    <CumulativeNonproductiveIdleHours datetime="2026-12-01T05:58:12Z">
+      <Hour>12.5</Hour>
+    </CumulativeNonproductiveIdleHours>
+    <FuelUsed datetime="2026-12-01T05:58:12Z">
+      <FuelUnits>litre</FuelUnits>
+      <FuelConsumed>51234.7</FuelConsumed>
+    </FuelUsed>
+    <EngineStatus datetime="2026-12-01T05:58:12Z">
+      <EngineNumber>1</EngineNumber>
+      <Running>false</Running>
+    </EngineStatus>
+  </Equipment>
+</Fleet>
